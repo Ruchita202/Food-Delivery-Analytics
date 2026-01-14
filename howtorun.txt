@@ -1,0 +1,7 @@
+go to cmd from this page directly then
+run 2 different lines
+
+
+pip install streamlit pandas scikit-learn
+
+streamlit run app.py
